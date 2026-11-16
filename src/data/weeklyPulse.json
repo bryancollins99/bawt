@@ -1,110 +1,110 @@
 {
-  "generatedAt": "2026-11-09T14:57:33.791Z",
-  "weekOf": "2026-11-09",
+  "generatedAt": "2026-11-16T14:34:00.097Z",
+  "weekOf": "2026-11-16",
   "items": [
     {
       "title": "Writing as a thinking tool",
       "url": "http://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html",
-      "points": 426,
-      "comments": 102,
+      "points": 475,
+      "comments": 116,
       "domain": "muratbuffalo.blogspot.com",
       "createdAt": "2026-11-08T10:41:52.000Z"
     },
     {
-      "title": "LLMs are not superhuman at reading and writing neural network weights",
-      "url": "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
-      "points": 151,
-      "comments": 23,
-      "domain": "seangoedecke.com",
-      "createdAt": "2026-11-02T22:26:53.000Z"
+      "title": "Writing correct software is hard and math alone won’t help us (2016)",
+      "url": "https://pron.github.io/posts/correctness-and-complexity",
+      "points": 375,
+      "comments": 186,
+      "domain": "pron.github.io",
+      "createdAt": "2026-11-12T10:28:26.000Z"
     },
     {
-      "title": "We're training a Figma-fluent editing model",
-      "url": "https://www.figma.com/blog/training-a-figma-fluent-editing-model/",
-      "points": 150,
-      "comments": 70,
-      "domain": "figma.com",
-      "createdAt": "2026-11-01T04:05:23.000Z"
+      "title": "AI is destroying the trust between writers and readers",
+      "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+      "points": 371,
+      "comments": 237,
+      "domain": "theatlantic.com",
+      "createdAt": "2026-11-13T11:13:46.000Z"
     },
     {
-      "title": "Writing seen in PHerc. 306B, for the first time in 2000 years",
-      "url": "https://scrollprize.substack.com/p/writing-seen-in-pherc-306b-for-the",
-      "points": 145,
-      "comments": 21,
-      "domain": "scrollprize.substack.com",
-      "createdAt": "2026-11-02T19:18:46.000Z"
+      "title": "M John Harrison becomes first science fiction author to win the Booker",
+      "url": "https://www.theguardian.com/books/2026/nov/09/m-john-harrison-the-end-of-everything-wins-2026-booker-prize",
+      "points": 173,
+      "comments": 123,
+      "domain": "theguardian.com",
+      "createdAt": "2026-11-10T07:40:52.000Z"
     },
     {
-      "title": "Five memorable books about programming (2008)",
-      "url": "https://prog21.dadgum.com/19.html",
-      "points": 140,
-      "comments": 91,
-      "domain": "prog21.dadgum.com",
-      "createdAt": "2026-11-07T17:30:49.000Z"
+      "title": "Book list for streetfighting computer scientists",
+      "url": "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
+      "points": 138,
+      "comments": 48,
+      "domain": "nick-black.com",
+      "createdAt": "2026-11-15T07:08:50.000Z"
     },
     {
-      "title": "Launch HN: Kino AI (YC S23) – AI media manager and video editor",
-      "url": "https://news.ycombinator.com/item?id=50368804",
-      "points": 111,
-      "comments": 36,
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-11-04T17:31:53.000Z"
+      "title": "Show HN: STE80 Humanizer – de-AI text by writing 80% of the way to ASD-STE100",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "points": 114,
+      "comments": 44,
+      "domain": "github.com",
+      "createdAt": "2026-11-09T18:05:44.000Z"
+    },
+    {
+      "title": "The Computer Graphics Book of Knowledge (1999)",
+      "url": "https://www.cs.cmu.edu/~ph/nyit/masson/history.htm",
+      "points": 83,
+      "comments": 19,
+      "domain": "cs.cmu.edu",
+      "createdAt": "2026-11-11T15:50:02.000Z"
+    },
+    {
+      "title": "Are we just going to ignore that books are destroyed for AI?",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/",
+      "points": 61,
+      "comments": 72,
+      "domain": "forbes.com",
+      "createdAt": "2026-11-13T18:14:38.000Z"
     },
     {
       "title": "The Cost of Blogging",
       "url": "https://onlinegoddess.net/2026/11/the-cost-of-blogging/",
       "points": 56,
-      "comments": 57,
+      "comments": 58,
       "domain": "onlinegoddess.net",
       "createdAt": "2026-11-05T20:14:25.000Z"
     },
     {
-      "title": "A lack of male protagonists is making it harder to get young boys into books",
-      "url": "https://www.theatlantic.com/culture/2026/11/middle-grade-reading-male-protagonists/689285/",
-      "points": 46,
-      "comments": 114,
-      "domain": "theatlantic.com",
-      "createdAt": "2026-11-08T13:07:37.000Z"
-    },
-    {
       "title": "370 Books in 20 months: South African author defends her use of AI",
       "url": "https://www.enca.com/lifestyle/370-books-20-months-sa-author-defends-her-use-ai",
-      "points": 38,
-      "comments": 79,
+      "points": 45,
+      "comments": 91,
       "domain": "enca.com",
       "createdAt": "2026-11-09T07:21:33.000Z"
     },
     {
-      "title": "AI triggers PCB shortage for PC makers as order books full until 2030, costs 12x",
-      "url": "https://www.tomshardware.com/pc-components/ai-demand-triggers-massive-pcb-shortage-for-pc-makers-as-order-books-full-until-2030-lead-times-stretch-to-30-months-as-material-costs-surge-12x",
-      "points": 21,
-      "comments": 7,
-      "domain": "tomshardware.com",
-      "createdAt": "2026-11-04T23:05:24.000Z"
+      "title": "Ask HN: Best books you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=50501990",
+      "points": 19,
+      "comments": 9,
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-11-14T23:06:26.000Z"
     },
     {
-      "title": "Pliny – Letters – Book 7 Letter 27 (On Ghosts)",
-      "url": "https://vroma.org/vromans/hwalker/Pliny/Pliny07-27-E.html?utm",
-      "points": 14,
-      "comments": 1,
-      "domain": "vroma.org",
-      "createdAt": "2026-11-06T17:57:40.000Z"
-    },
-    {
-      "title": "Show HN: LLM weight editing tool made by a 15-year-old",
-      "url": "https://github.com/Miyamoto-Renya/LaplacesScissors",
-      "points": 14,
+      "title": "'Anti-fascist economics' would lower cost of basic essentials, author says",
+      "url": "https://www.abc.net.au/news/2026-11-16/anti-fascist-economics-isabella-weber-cost-of-living-essentials/107382064",
+      "points": 19,
       "comments": 2,
-      "domain": "github.com",
-      "createdAt": "2026-11-08T02:37:10.000Z"
+      "domain": "abc.net.au",
+      "createdAt": "2026-11-15T21:21:57.000Z"
     },
     {
-      "title": "I turned 100 old science fiction books into a database of 6,222 startup ideas",
-      "url": "https://www.reddit.com/r/SideProject/comments/1xly9r8/i_turned_100_old_science_fiction_books_into_a/",
-      "points": 12,
-      "comments": 5,
-      "domain": "reddit.com",
-      "createdAt": "2026-11-05T20:22:58.000Z"
+      "title": "Ask HN: Do you see a human written book more valuable than an AI written one?",
+      "url": "https://news.ycombinator.com/item?id=50481227",
+      "points": 14,
+      "comments": 23,
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-11-13T10:20:59.000Z"
     },
     {
       "title": "Firefox Security and Privacy Newsletter 2026 Q3",
