@@ -1,126 +1,126 @@
 {
-  "generatedAt": "2026-11-16T14:34:00.097Z",
-  "weekOf": "2026-11-16",
+  "generatedAt": "2026-11-23T17:10:22.498Z",
+  "weekOf": "2026-11-23",
   "items": [
     {
-      "title": "Writing as a thinking tool",
-      "url": "http://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html",
-      "points": 475,
-      "comments": 116,
-      "domain": "muratbuffalo.blogspot.com",
-      "createdAt": "2026-11-08T10:41:52.000Z"
+      "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
+      "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+      "points": 285,
+      "comments": 123,
+      "domain": "masteringemacs.org",
+      "createdAt": "2026-11-20T20:03:59.000Z"
     },
     {
-      "title": "Writing correct software is hard and math alone won’t help us (2016)",
-      "url": "https://pron.github.io/posts/correctness-and-complexity",
-      "points": 375,
-      "comments": 186,
-      "domain": "pron.github.io",
-      "createdAt": "2026-11-12T10:28:26.000Z"
-    },
-    {
-      "title": "AI is destroying the trust between writers and readers",
-      "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
-      "points": 371,
-      "comments": 237,
-      "domain": "theatlantic.com",
-      "createdAt": "2026-11-13T11:13:46.000Z"
+      "title": "An Oregon library ditched Dewey Decimal and got people excited about books again",
+      "url": "https://www.fastcompany.com/91597520/oregon-library-ditched-dewey-decimal-wayfinding-system",
+      "points": 243,
+      "comments": 178,
+      "domain": "fastcompany.com",
+      "createdAt": "2026-11-17T19:35:12.000Z"
     },
     {
       "title": "M John Harrison becomes first science fiction author to win the Booker",
       "url": "https://www.theguardian.com/books/2026/nov/09/m-john-harrison-the-end-of-everything-wins-2026-booker-prize",
-      "points": 173,
-      "comments": 123,
+      "points": 174,
+      "comments": 124,
       "domain": "theguardian.com",
       "createdAt": "2026-11-10T07:40:52.000Z"
     },
     {
-      "title": "Book list for streetfighting computer scientists",
-      "url": "https://nick-black.com/dankwiki/index.php?title=Book_list_for_streetfighting_computer_scientists",
-      "points": 138,
-      "comments": 48,
-      "domain": "nick-black.com",
-      "createdAt": "2026-11-15T07:08:50.000Z"
+      "title": "Show HN: Foolscap – a writing app that reads your book and never writes for you",
+      "url": "https://foolscap.works/",
+      "points": 132,
+      "comments": 96,
+      "domain": "foolscap.works",
+      "createdAt": "2026-11-19T13:21:20.000Z"
     },
     {
       "title": "Show HN: STE80 Humanizer – de-AI text by writing 80% of the way to ASD-STE100",
       "url": "https://github.com/Dodaios/ste80-humanizer",
-      "points": 114,
-      "comments": 44,
+      "points": 118,
+      "comments": 45,
       "domain": "github.com",
       "createdAt": "2026-11-09T18:05:44.000Z"
-    },
-    {
-      "title": "The Computer Graphics Book of Knowledge (1999)",
-      "url": "https://www.cs.cmu.edu/~ph/nyit/masson/history.htm",
-      "points": 83,
-      "comments": 19,
-      "domain": "cs.cmu.edu",
-      "createdAt": "2026-11-11T15:50:02.000Z"
-    },
-    {
-      "title": "Are we just going to ignore that books are destroyed for AI?",
-      "url": "https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/",
-      "points": 61,
-      "comments": 72,
-      "domain": "forbes.com",
-      "createdAt": "2026-11-13T18:14:38.000Z"
-    },
-    {
-      "title": "The Cost of Blogging",
-      "url": "https://onlinegoddess.net/2026/11/the-cost-of-blogging/",
-      "points": 56,
-      "comments": 58,
-      "domain": "onlinegoddess.net",
-      "createdAt": "2026-11-05T20:14:25.000Z"
-    },
-    {
-      "title": "370 Books in 20 months: South African author defends her use of AI",
-      "url": "https://www.enca.com/lifestyle/370-books-20-months-sa-author-defends-her-use-ai",
-      "points": 45,
-      "comments": 91,
-      "domain": "enca.com",
-      "createdAt": "2026-11-09T07:21:33.000Z"
-    },
-    {
-      "title": "Ask HN: Best books you read in 2026?",
-      "url": "https://news.ycombinator.com/item?id=50501990",
-      "points": 19,
-      "comments": 9,
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-11-14T23:06:26.000Z"
     },
     {
       "title": "'Anti-fascist economics' would lower cost of basic essentials, author says",
       "url": "https://www.abc.net.au/news/2026-11-16/anti-fascist-economics-isabella-weber-cost-of-living-essentials/107382064",
       "points": 19,
-      "comments": 2,
+      "comments": 3,
       "domain": "abc.net.au",
       "createdAt": "2026-11-15T21:21:57.000Z"
     },
     {
-      "title": "Ask HN: Do you see a human written book more valuable than an AI written one?",
-      "url": "https://news.ycombinator.com/item?id=50481227",
-      "points": 14,
-      "comments": 23,
-      "domain": "news.ycombinator.com",
-      "createdAt": "2026-11-13T10:20:59.000Z"
-    },
-    {
-      "title": "Firefox Security and Privacy Newsletter 2026 Q3",
-      "url": "https://attackanddefense.dev/2026/11/02/firefox-security-and-privacy-newsletter-q3.html",
-      "points": 10,
-      "comments": 0,
-      "domain": "attackanddefense.dev",
-      "createdAt": "2026-11-03T15:11:04.000Z"
-    },
-    {
-      "title": "Writing as an act of rebellion (Despite the AI psychosis)",
-      "url": "https://charlesfonseca.substack.com/p/writing-as-an-act-of-rebellion",
-      "points": 10,
+      "title": "I got banned from Lobsters for writing like an LLM",
+      "url": "https://en.andros.dev/blog/94a77341/i-got-banned-from-lobsters-for-writing-like-an-llm/",
+      "points": 9,
       "comments": 2,
-      "domain": "charlesfonseca.substack.com",
-      "createdAt": "2026-11-04T01:21:28.000Z"
+      "domain": "en.andros.dev",
+      "createdAt": "2026-11-21T17:00:41.000Z"
+    },
+    {
+      "title": "Tor Books Removes Book Cover Generated with AI",
+      "url": "https://bsky.app/profile/torbooks.bsky.social/post/3n2r7ra4rki2w",
+      "points": 8,
+      "comments": 0,
+      "domain": "bsky.app",
+      "createdAt": "2026-11-20T23:14:11.000Z"
+    },
+    {
+      "title": "I'm Begging You: Never Write with A.I",
+      "url": "https://www.nytimes.com/2026/08/04/opinion/artificial-intelligence-ai-writing.html",
+      "points": 7,
+      "comments": 1,
+      "domain": "nytimes.com",
+      "createdAt": "2026-11-10T08:47:35.000Z"
+    },
+    {
+      "title": "Show HN: Commune, one feed for newsletters on Beehiiv, Kit, Ghost, and more",
+      "url": "https://usecommune.com",
+      "points": 6,
+      "comments": 1,
+      "domain": "usecommune.com",
+      "createdAt": "2026-11-10T11:55:55.000Z"
+    },
+    {
+      "title": "What Does It Mean to Write 'Like a Human'?",
+      "url": "https://www.nytimes.com/2026/11/22/opinion/ai-writing-technology-human-colonialism.html",
+      "points": 6,
+      "comments": 1,
+      "domain": "nytimes.com",
+      "createdAt": "2026-11-22T15:26:55.000Z"
+    },
+    {
+      "title": "First pre-2020 long-form writing detected as 100% AI by Pangram",
+      "url": "https://twitter.com/max_spero_/status/2122032840204226687",
+      "points": 5,
+      "comments": 0,
+      "domain": "twitter.com",
+      "createdAt": "2026-11-15T19:38:10.000Z"
+    },
+    {
+      "title": "Famous Books That Were Written Under the Influence of Drugs",
+      "url": "https://www.mentalfloss.com/literature/books/books-written-under-influence-drugs",
+      "points": 5,
+      "comments": 0,
+      "domain": "mentalfloss.com",
+      "createdAt": "2026-11-22T16:08:19.000Z"
+    },
+    {
+      "title": "What gives away LLM writing",
+      "url": "https://mnemosyneresearch.com/findings/what-gives-away-ai-writing",
+      "points": 4,
+      "comments": 1,
+      "domain": "mnemosyneresearch.com",
+      "createdAt": "2026-11-16T17:55:58.000Z"
+    },
+    {
+      "title": "I'm starting a book club but for math and physics textbooks",
+      "url": "https://www.penandpaperclub.com/why",
+      "points": 4,
+      "comments": 3,
+      "domain": "penandpaperclub.com",
+      "createdAt": "2026-11-19T03:58:48.000Z"
     }
   ]
 }
