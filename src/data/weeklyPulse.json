@@ -1,86 +1,78 @@
 {
-  "generatedAt": "2026-11-23T17:10:22.498Z",
-  "weekOf": "2026-11-23",
+  "generatedAt": "2026-11-30T18:08:00.948Z",
+  "weekOf": "2026-11-30",
   "items": [
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "points": 682,
+      "comments": 538,
+      "domain": "neuralnetworksanddeeplearning.com",
+      "createdAt": "2026-11-27T19:31:01.000Z"
+    },
+    {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "points": 359,
+      "comments": 101,
+      "domain": "torrentfreak.com",
+      "createdAt": "2026-11-29T16:24:27.000Z"
+    },
     {
       "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
       "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
-      "points": 285,
-      "comments": 123,
+      "points": 293,
+      "comments": 125,
       "domain": "masteringemacs.org",
       "createdAt": "2026-11-20T20:03:59.000Z"
     },
     {
-      "title": "An Oregon library ditched Dewey Decimal and got people excited about books again",
-      "url": "https://www.fastcompany.com/91597520/oregon-library-ditched-dewey-decimal-wayfinding-system",
-      "points": 243,
-      "comments": 178,
-      "domain": "fastcompany.com",
-      "createdAt": "2026-11-17T19:35:12.000Z"
-    },
-    {
-      "title": "M John Harrison becomes first science fiction author to win the Booker",
-      "url": "https://www.theguardian.com/books/2026/nov/09/m-john-harrison-the-end-of-everything-wins-2026-booker-prize",
-      "points": 174,
-      "comments": 124,
-      "domain": "theguardian.com",
-      "createdAt": "2026-11-10T07:40:52.000Z"
-    },
-    {
       "title": "Show HN: Foolscap – a writing app that reads your book and never writes for you",
       "url": "https://foolscap.works/",
-      "points": 132,
+      "points": 133,
       "comments": 96,
       "domain": "foolscap.works",
       "createdAt": "2026-11-19T13:21:20.000Z"
     },
     {
-      "title": "Show HN: STE80 Humanizer – de-AI text by writing 80% of the way to ASD-STE100",
-      "url": "https://github.com/Dodaios/ste80-humanizer",
-      "points": 118,
-      "comments": 45,
-      "domain": "github.com",
-      "createdAt": "2026-11-09T18:05:44.000Z"
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "points": 43,
+      "comments": 65,
+      "domain": "news.ycombinator.com",
+      "createdAt": "2026-11-29T04:43:45.000Z"
     },
     {
-      "title": "'Anti-fascist economics' would lower cost of basic essentials, author says",
-      "url": "https://www.abc.net.au/news/2026-11-16/anti-fascist-economics-isabella-weber-cost-of-living-essentials/107382064",
-      "points": 19,
-      "comments": 3,
-      "domain": "abc.net.au",
-      "createdAt": "2026-11-15T21:21:57.000Z"
+      "title": "Dungeons and Dragons maker will pass AI settlement money to authors",
+      "url": "https://www.seattletimes.com/business/dungeons-dragons-maker-will-pass-ai-settlement-money-to-authors/",
+      "points": 21,
+      "comments": 4,
+      "domain": "seattletimes.com",
+      "createdAt": "2026-11-27T17:05:45.000Z"
     },
     {
-      "title": "I got banned from Lobsters for writing like an LLM",
-      "url": "https://en.andros.dev/blog/94a77341/i-got-banned-from-lobsters-for-writing-like-an-llm/",
-      "points": 9,
-      "comments": 2,
-      "domain": "en.andros.dev",
-      "createdAt": "2026-11-21T17:00:41.000Z"
+      "title": "Who wrote the Book of Mormon? Testing with pre-1830 language models",
+      "url": "https://lifehug.com/book-of-mormon/",
+      "points": 18,
+      "comments": 10,
+      "domain": "lifehug.com",
+      "createdAt": "2026-11-26T05:14:43.000Z"
     },
     {
-      "title": "Tor Books Removes Book Cover Generated with AI",
-      "url": "https://bsky.app/profile/torbooks.bsky.social/post/3n2r7ra4rki2w",
-      "points": 8,
-      "comments": 0,
-      "domain": "bsky.app",
-      "createdAt": "2026-11-20T23:14:11.000Z"
-    },
-    {
-      "title": "I'm Begging You: Never Write with A.I",
-      "url": "https://www.nytimes.com/2026/08/04/opinion/artificial-intelligence-ai-writing.html",
+      "title": "Show HN: Lightscale AI – A language for LLMs to write business software",
+      "url": "https://lightscale.ai/",
       "points": 7,
       "comments": 1,
-      "domain": "nytimes.com",
-      "createdAt": "2026-11-10T08:47:35.000Z"
+      "domain": "lightscale.ai",
+      "createdAt": "2026-11-25T07:36:21.000Z"
     },
     {
-      "title": "Show HN: Commune, one feed for newsletters on Beehiiv, Kit, Ghost, and more",
-      "url": "https://usecommune.com",
-      "points": 6,
+      "title": "Started writing book on how ai changes development.formals, docs, tests",
+      "url": "https://github.com/posix4e/growing-verified-systems",
+      "points": 7,
       "comments": 1,
-      "domain": "usecommune.com",
-      "createdAt": "2026-11-10T11:55:55.000Z"
+      "domain": "github.com",
+      "createdAt": "2026-11-28T15:48:05.000Z"
     },
     {
       "title": "What Does It Mean to Write 'Like a Human'?",
@@ -91,36 +83,44 @@
       "createdAt": "2026-11-22T15:26:55.000Z"
     },
     {
-      "title": "First pre-2020 long-form writing detected as 100% AI by Pangram",
-      "url": "https://twitter.com/max_spero_/status/2122032840204226687",
+      "title": "Frontier models need only one text to unmask its human or AI author",
+      "url": "https://arxiv.org/abs/2611.26216",
+      "points": 6,
+      "comments": 2,
+      "domain": "arxiv.org",
+      "createdAt": "2026-11-28T03:32:57.000Z"
+    },
+    {
+      "title": "The Failure of Frodo Baggins (massive insight about successful storytelling)",
+      "url": "https://ericfalden.substack.com/p/the-failure-of-frodo-baggins",
       "points": 5,
       "comments": 0,
-      "domain": "twitter.com",
-      "createdAt": "2026-11-15T19:38:10.000Z"
+      "domain": "ericfalden.substack.com",
+      "createdAt": "2026-11-27T19:11:57.000Z"
     },
     {
-      "title": "Famous Books That Were Written Under the Influence of Drugs",
-      "url": "https://www.mentalfloss.com/literature/books/books-written-under-influence-drugs",
+      "title": "VLC Lead Developer Jean Baptiste Kempf accidentally publishes AI writing prompt",
+      "url": "https://www.reddit.com/r/VLC/comments/1y89y9g/vlc_lead_developer_jean_baptiste_kempfs/",
       "points": 5,
-      "comments": 0,
-      "domain": "mentalfloss.com",
-      "createdAt": "2026-11-22T16:08:19.000Z"
-    },
-    {
-      "title": "What gives away LLM writing",
-      "url": "https://mnemosyneresearch.com/findings/what-gives-away-ai-writing",
-      "points": 4,
-      "comments": 1,
-      "domain": "mnemosyneresearch.com",
-      "createdAt": "2026-11-16T17:55:58.000Z"
-    },
-    {
-      "title": "I'm starting a book club but for math and physics textbooks",
-      "url": "https://www.penandpaperclub.com/why",
-      "points": 4,
       "comments": 3,
-      "domain": "penandpaperclub.com",
-      "createdAt": "2026-11-19T03:58:48.000Z"
+      "domain": "reddit.com",
+      "createdAt": "2026-11-29T12:01:02.000Z"
+    },
+    {
+      "title": "Dreamcoder – coding harness from the author of Mastering Emacs",
+      "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+      "points": 4,
+      "comments": 0,
+      "domain": "masteringemacs.org",
+      "createdAt": "2026-11-20T11:34:46.000Z"
+    },
+    {
+      "title": "Odin November 2026 Newsletter",
+      "url": "https://odin-lang.org/news/newsletter-2026-11/",
+      "points": 4,
+      "comments": 0,
+      "domain": "odin-lang.org",
+      "createdAt": "2026-11-21T14:22:04.000Z"
     }
   ]
 }
